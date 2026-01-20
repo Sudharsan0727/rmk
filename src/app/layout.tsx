@@ -15,6 +15,9 @@ const outfit = Outfit({
 export const metadata: Metadata = {
   title: "RMK Group | Global Conglomerate",
   description: "A premium, diversified business group delivering scalable solutions across multiple industries.",
+  icons: {
+    icon: "/logo.png",
+  },
 };
 
 export default function RootLayout({
