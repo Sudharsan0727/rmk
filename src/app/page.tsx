@@ -3,476 +3,661 @@ import Hero from "@/components/Hero";
 import Services from "@/components/Services";
 import Footer from "@/components/Footer";
 import Image from "next/image";
-import { Mail, Phone, MapPin, Send, Globe, MessageSquare, Shield, Zap, Heart, Target, ArrowRight } from "lucide-react";
+import Link from "next/link";
+import { Mail, Phone, MapPin, Send, Globe, MessageSquare, Shield, Zap, Heart, Target, ArrowRight, ArrowUpRight, TrendingUp, Award, Building2, Users, CheckCircle, PieChart, BarChart, Scale, Calendar, Trophy, Sprout, Film, Check, Globe2, FileText, Play } from "lucide-react";
+import Reveal from "@/components/Reveal";
+import AnimatedButton from "@/components/AnimatedButton";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-background relative selection:bg-primary/30 selection:text-white">
+    <main className="min-h-screen bg-white relative selection:bg-primary/30 selection:text-white">
       <Navbar />
       <Hero />
 
-      {/* About Overview Section */}
-      <section id="about" className="relative py-20 lg:py-32 overflow-hidden">
+      {/* SECTION: About Us - Global Impact Mural (Project Driven) */}
+      <section id="about" className="py-16 lg:py-32 bg-white relative overflow-hidden">
+        {/* Decorative Watermark */}
+        <div className="absolute top-10 right-10 opacity-[0.03] select-none pointer-events-none animate-slow-zoom hidden lg:block">
+          <h2 className="text-[15rem] font-black font-display rotate-12">ESTD 2009</h2>
+        </div>
 
-        {/* Gradient Background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-slate-50 via-white to-blue-50/30"></div>
+        <div className="max-w-7xl mx-auto px-4 relative z-10">
+          <div className="grid lg:grid-cols-2 gap-20 items-center">
 
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-
-          {/* Top Section: Content + Image */}
-          <div className="grid lg:grid-cols-5 gap-12 mb-20 items-center">
-
-            {/* Left Content - 3 columns */}
-            <div className="lg:col-span-3">
-              <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 rounded-full mb-6">
-                <div className="w-2 h-2 bg-primary rounded-full animate-pulse"></div>
-                <span className="text-sm font-bold text-primary uppercase tracking-wider">Since 2005</span>
-              </div>
-
-              <h2 className="text-4xl lg:text-6xl font-bold text-foreground mb-6 leading-tight">
-                About <span className="text-primary">RMK Group</span>
-              </h2>
-
-              <h3 className="text-2xl font-semibold text-secondary mb-6">
-                A Trusted Partner Across Industries
-              </h3>
-
-              <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                A diverse business group delivering scalable solutions across manpower, finance, documentation, media, and global trade — built on trust, compliance, and long-term partnerships.
-              </p>
-
-              <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-                Our commitment to excellence has established us as a trusted name across multiple industries, serving businesses and individuals through reliable, growth-focused solutions.
-              </p>
-
-              <a href="#contact" className="inline-flex items-center gap-2 px-8 py-4 bg-slate-900 text-white rounded-full font-bold hover:bg-primary transition-colors shadow-lg">
-                Let's Connect <span>→</span>
-              </a>
-            </div>
-
-            {/* Right Image - 2 columns */}
-            <div className="lg:col-span-2">
-              <div className="relative aspect-square rounded-3xl overflow-hidden shadow-2xl">
+            {/* Left: Full-Scale Corporate Visual */}
+            <Reveal animation="fade-in-left">
+              <div className="relative w-full aspect-square sm:aspect-video lg:aspect-square rounded-[2rem] lg:rounded-[2.5rem] overflow-hidden shadow-2xl border-[6px] lg:border-[8px] border-white">
                 <Image
-                  src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2301&auto=format&fit=crop"
-                  alt=""
+                  src="/Land_promotors.png"
+                  alt="RMK Group Land Promotors"
                   fill
                   className="object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
-                <div className="absolute bottom-8 left-8 right-8 text-white">
-                  <p className="text-sm font-bold uppercase tracking-wider mb-2">Global Presence</p>
-                  <p className="text-4xl font-bold">15+ Countries</p>
-                </div>
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 via-transparent to-transparent"></div>
               </div>
+            </Reveal>
+
+            {/* Right: The Narrative & Alliances */}
+            <div className="space-y-10 lg:pl-5">
+              <Reveal delay={200}>
+                <div className="space-y-6">
+                  <div className="inline-flex items-center gap-3 px-6 py-2 rounded-full bg-[#fff4f0] border border-primary/10">
+                    <div className="w-5 h-5 rounded-full border-2 border-primary flex items-center justify-center">
+                      <Check className="w-2.5 h-2.5 text-primary stroke-[4]" />
+                    </div>
+                    <span className="text-xs font-bold uppercase tracking-[0.1em] text-primary font-display">About Us</span>
+                  </div>
+                  <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight tracking-tight">
+                    A Legacy of <span className="text-primary italic font-semibold">Trust.</span>
+                  </h2>
+                  <div className="text-base md:text-lg text-slate-600 font-normal leading-relaxed font-sans max-w-2xl space-y-6">
+                    <p>
+                      <span className="text-slate-900 font-semibold">RMK Group of Company</span> is a multi-service organization committed to empowering communities, supporting creative talent, and delivering reliable professional services. With a strong presence across <span className="text-slate-900 font-bold">real estate, cinema production, legal consulting, documentation, and GST filing,</span> we operate with a vision to create sustainable growth for individuals, businesses, and society.
+                    </p>
+                    <p>
+                      Beyond commercial services, RMK Group actively works through its associated NGOs - <span className="text-primary font-bold">Rural Development Organization (RDO)</span> and <span className="text-primary font-bold">Film Development Organization (FILMDO)</span> - to drive social impact, cultural development, and grassroots empowerment. Our initiatives span rural development programs, organic farming awareness, legal aid camps, sports events, cultural celebrations, and film-based platforms that recognize emerging talent.
+                    </p>
+                  </div>
+                </div>
+              </Reveal>
+
+
+              <Reveal delay={500}>
+                <div className="pt-1">
+                  <AnimatedButton href="/about" className="px-8 py-4 rounded-2xl">
+                    Explore Full Profile <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                  </AnimatedButton>
+                </div>
+              </Reveal>
             </div>
 
           </div>
-
-
-
-          {/* Stats Section */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              { icon: "🌍", value: "15+", label: "Global Markets" },
-              { icon: "🏢", value: "5", label: "Business Sectors" },
-              { icon: "🤝", value: "1000+", label: "Satisfied Clients" },
-              { icon: "⭐", value: "20+", label: "Years of Excellence" }
-            ].map((stat, i) => (
-              <div key={i} className="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition-shadow border border-slate-100">
-                <div className="text-4xl mb-4">{stat.icon}</div>
-                <p className="text-3xl font-bold text-foreground mb-1">{stat.value}</p>
-                <p className="text-sm font-medium text-muted-foreground">{stat.label}</p>
-              </div>
-            ))}
-          </div>
-
         </div>
       </section>
 
       <Services />
 
-      {/* Why RMK Works Section - Corporate Institution (Timeline Style) */}
-      <section className="py-24 lg:py-40 bg-[#f8fafc] relative overflow-hidden">
+      {/* SECTION: Why Choose Us - Strategic Split Narrative */}
+      <section className="relative bg-white overflow-hidden">
+        <div className="flex flex-col lg:flex-row min-h-[90vh]">
 
-        {/* Background Decorative Grid */}
-        <div className="absolute inset-0 opacity-[0.03] pointer-events-none" style={{ backgroundImage: 'radial-gradient(#000 1px, transparent 1px)', backgroundSize: '40px 40px' }}></div>
+          {/* Left: The Power Brand Panel */}
+          <div className="w-full lg:w-[45%] bg-slate-950 p-8 sm:p-12 lg:p-24 flex flex-col justify-center relative overflow-hidden">
+            <Reveal animation="fade-in-left">
+              {/* Background Texture Card */}
+              <div className="absolute inset-0 opacity-[0.03] pointer-events-none" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, white 1px, transparent 0)', backgroundSize: '32px 32px' }}></div>
 
-        <div className="max-w-5xl mx-auto px-4 relative z-10">
+              <div className="relative z-10 space-y-10">
+                <div className="inline-flex items-center gap-3 px-6 py-2 rounded-full bg-white/5 border border-white/10">
+                  <div className="w-5 h-5 rounded-full border-2 border-primary flex items-center justify-center">
+                    <Check className="w-2.5 h-2.5 text-primary stroke-[4]" />
+                  </div>
+                  <span className="text-xs font-bold uppercase tracking-[0.1em] text-white/80 font-display">Why RMK Group</span>
+                </div>
 
-          <div className="text-center mb-20">
-            <h2 className="text-sm font-black text-primary uppercase tracking-[0.4em] mb-4">Corporate DNA</h2>
-            <h3 className="text-4xl lg:text-7xl font-bold text-slate-900 mb-6">Why RMK Works</h3>
-            <div className="w-16 h-1.5 bg-primary mx-auto mb-10"></div>
+                <h2 className="text-5xl lg:text-7xl font-bold text-white leading-tight tracking-tight">
+                  Engineering <br />
+                  <span className="text-primary italic font-semibold">Stability</span> <br />
+                  Since 2009.
+                </h2>
+
+                <p className="text-lg text-slate-400 font-normal leading-relaxed max-w-md">
+                  We bridge the gap between complex challenges and sustainable solutions across real estate, cinema, and recruitment.
+                </p>
+
+              </div>
+            </Reveal>
+
+            {/* Oversized Background Watermark */}
+            <div className="absolute -bottom-20 -left-10 text-[20rem] font-black text-white/4 font-display select-none">RMK</div>
           </div>
 
-          <div className="relative">
-            {/* Vertical Line */}
-            <div className="absolute left-[20px] lg:left-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-primary/50 via-slate-200 to-transparent -translate-x-1/2 hidden md:block"></div>
-
-            <div className="space-y-24">
-
-              {/* Feature 1 */}
-              <div className="relative flex flex-col md:flex-row items-center md:justify-between group">
-                <div className="md:w-[45%] text-left md:text-right order-2 md:order-1 mt-8 md:mt-0">
-                  <h4 className="text-3xl font-bold text-slate-900 mb-4 group-hover:text-primary transition-colors">Built on Trust & Compliance</h4>
-                  <p className="text-lg text-slate-600 leading-relaxed font-light">
-                    Clear processes and registered operations. We prioritize regulatory compliance and
-                    ethical business practices in everything we do, creating a secure environment for
-                    stakeholders.
-                  </p>
-                </div>
-
-                {/* Center Node */}
-                <div className="absolute left-[20px] lg:left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-white border-4 border-primary shadow-xl z-20 flex items-center justify-center group-hover:bg-primary transition-all duration-500 hidden md:flex">
-                  <div className="w-2 h-2 bg-primary rounded-full group-hover:bg-white"></div>
-                </div>
-
-                <div className="md:w-[45%] order-1 md:order-2 flex justify-start md:justify-start">
-                  <div className="p-4 bg-white rounded-[2rem] shadow-sm border border-slate-100 group-hover:shadow-2xl transition-all duration-500">
-                    <div className="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center text-primary text-3xl font-bold">01</div>
+          {/* Right: The Structural Card Grid */}
+          <div className="w-full lg:w-[55%] bg-slate-50 p-8 sm:p-12 lg:p-24 flex flex-col justify-center relative">
+            <div className="grid md:grid-cols-2 gap-8 relative z-10">
+              {[
+                { icon: Shield, title: "Total Integrity", desc: "100% legal compliance and professional transparency in every sector." },
+                { icon: Zap, title: "Rapid Scale", desc: "Fast-track operations designed for immediate market impact and growth." },
+                { icon: Target, title: "Precision Focus", desc: "Data-driven recruitment and urban development strategies." },
+                { icon: Award, title: "Award Winning", desc: "Recognized excellence in cinema production and social welfare." }
+              ].map((item, i) => (
+                <Reveal key={i} delay={i * 100 + 300}>
+                  <div className="bg-white p-10 rounded-[2.5rem] shadow-sm border border-slate-100 hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500 group hover:-translate-y-2 h-full">
+                    <div className="w-14 h-14 rounded-2xl bg-slate-50 flex items-center justify-center text-primary mb-8 group-hover:bg-primary group-hover:text-white transition-all transform group-hover:rotate-6">
+                      <item.icon className="w-6 h-6" />
+                    </div>
+                    <h4 className="text-2xl font-bold text-slate-900 mb-4 tracking-tight font-display">{item.title}</h4>
+                    <p className="text-sm text-slate-500 font-normal leading-relaxed">{item.desc}</p>
                   </div>
+                </Reveal>
+              ))}
+            </div>
+
+            {/* Branding Floating Disc */}
+            <div className="absolute top-1/2 left-0 -translate-x-1/2 -translate-y-1/2 hidden xl:block z-20">
+              <div className="w-32 h-32 bg-primary rounded-full shadow-2xl flex items-center justify-center p-2 border-8 border-white group hover:scale-110 transition-transform">
+                <div className="w-full h-full rounded-full border border-dashed border-white/30 flex items-center justify-center animate-spin-slow">
+                  <span className="text-[8px] font-bold text-white uppercase text-center leading-tight tracking-[0.2em]">RMK GROUP<br />EST 2009</span>
                 </div>
               </div>
+            </div>
+          </div>
 
-              {/* Feature 2 */}
-              <div className="relative flex flex-col md:flex-row items-center md:justify-between group">
-                <div className="md:w-[45%] order-1 md:order-1 flex justify-start md:justify-end">
-                  <div className="p-4 bg-white rounded-[2rem] shadow-sm border border-slate-100 group-hover:shadow-2xl transition-all duration-500">
-                    <div className="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center text-secondary text-3xl font-bold">02</div>
+        </div>
+      </section>
+      {/* SECTION: Strategic Alliances - Corporate Alliance Mural */}
+      <section className="py-24 lg:py-48 bg-white relative overflow-hidden">
+        {/* Decorative Background: Section Title Watermark */}
+        <div className="absolute top-1/2 left-0 -translate-y-1/2 -translate-x-1/4 select-none pointer-events-none opacity-[0.02]">
+          <h2 className="text-[25rem] font-black font-display leading-none text-slate-900 uppercase">Alliance</h2>
+        </div>
+
+        <div className="max-w-7xl mx-auto px-4 relative z-10">
+          <div className="flex flex-col lg:flex-row items-end justify-between mb-20 gap-12">
+            <div className="max-w-3xl space-y-6">
+              <Reveal>
+                <div className="inline-flex items-center gap-3 px-6 py-2 rounded-full bg-[#fff4f0] border border-primary/10">
+                  <div className="w-5 h-5 rounded-full border-2 border-primary flex items-center justify-center">
+                    <Check className="w-2.5 h-2.5 text-primary stroke-[4]" />
                   </div>
+                  <span className="text-xs font-bold uppercase tracking-[0.1em] text-primary font-display">Global Partnerships</span>
                 </div>
+                <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight tracking-tight">
+                  A Legacy of <br />
+                  <span className="text-primary italic font-semibold">Purposeful Collaboration.</span>
+                </h2>
+              </Reveal>
+            </div>
 
-                {/* Center Node */}
-                <div className="absolute left-[20px] lg:left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-white border-4 border-secondary shadow-xl z-20 flex items-center justify-center group-hover:bg-secondary transition-all duration-500 hidden md:flex">
-                  <div className="w-2 h-2 bg-secondary rounded-full group-hover:bg-white"></div>
-                </div>
-
-                <div className="md:w-[45%] text-left order-2 md:order-2 mt-8 md:mt-0">
-                  <h4 className="text-3xl font-bold text-slate-900 mb-4 group-hover:text-secondary transition-colors">Multi-Industry Leadership</h4>
-                  <p className="text-lg text-slate-600 leading-relaxed font-light">
-                    Unified strength across businesses. Our diversified portfolio across finance, Real estate,
-                    and security allows us to serve clients with deep domain knowledge and unparalleled synergy.
-                  </p>
-                </div>
-              </div>
-
-              {/* Feature 3 */}
-              <div className="relative flex flex-col md:flex-row items-center md:justify-between group">
-                <div className="md:w-[45%] text-left md:text-right order-2 md:order-1 mt-8 md:mt-0">
-                  <h4 className="text-3xl font-bold text-slate-900 mb-4 group-hover:text-primary transition-colors">Future Partnerships</h4>
-                  <p className="text-lg text-slate-600 leading-relaxed font-light">
-                    Growth-centric relationships over mere transactions. We focus on long-term scalability
-                    and shared success, building a future where our partners thrive alongside us.
-                  </p>
-                </div>
-
-                {/* Center Node */}
-                <div className="absolute left-[20px] lg:left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-white border-4 border-primary shadow-xl z-20 flex items-center justify-center group-hover:bg-primary transition-all duration-500 hidden md:flex">
-                  <div className="w-2 h-2 bg-primary rounded-full group-hover:bg-white"></div>
-                </div>
-
-                <div className="md:w-[45%] order-1 md:order-2 flex justify-start md:justify-start">
-                  <div className="p-4 bg-white rounded-[2rem] shadow-sm border border-slate-100 group-hover:shadow-2xl transition-all duration-500">
-                    <div className="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center text-primary text-3xl font-bold">03</div>
+            {/* Impact Icons to fill the space */}
+            <div className="flex gap-8 pb-4">
+              {[
+                { icon: Sprout, label: "Rural" },
+                { icon: Film, label: "Cinema" },
+                { icon: Heart, label: "Social" }
+              ].map((item, i) => (
+                <Reveal key={i} delay={200 + (i * 100)}>
+                  <div className="flex flex-col items-center gap-3 group/icon cursor-default">
+                    <div className="w-14 h-14 rounded-2xl bg-slate-50 border border-slate-100 flex items-center justify-center text-primary shadow-sm group-hover/icon:bg-primary group-hover/icon:text-white transition-all">
+                      <item.icon className="w-6 h-6" />
+                    </div>
+                    <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 group-hover/icon:text-primary transition-colors">{item.label}</span>
                   </div>
-                </div>
-              </div>
+                </Reveal>
+              ))}
+            </div>
+          </div>
 
+          <div className="space-y-32">
+            {/* PILLAR: RDO (Rural Development) */}
+            <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-32 group">
+              <div className="w-full lg:w-1/2 relative order-2 lg:order-1">
+                <Reveal animation="fade-in-right">
+                  <div className="absolute -top-20 -left-10 text-[18rem] font-black text-slate-100 font-display select-none -z-10 group-hover:text-primary/5 transition-colors">01</div>
+                  <div className="space-y-8">
+                    <div className="inline-block px-4 py-1.5 rounded-lg bg-primary text-white text-[10px] font-bold uppercase tracking-[0.4em]">Social Backbone</div>
+                    <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight tracking-tight">Rural Development <br /> <span className="text-primary italic font-semibold">Organization.</span></h3>
+                    <p className="text-base md:text-lg text-slate-600 font-normal leading-relaxed max-w-xl">
+                      Since 2009, RDO has been the cornerstone of our community impact. We've empowered <span className="font-bold text-slate-900">2,000+ farmers</span> by providing specialized seeds, organic farming workshops, and critical irrigation machinery.
+                    </p>
+                    {/* Structural Performance Tags */}
+                    <div className="grid grid-cols-2 gap-8 pt-10 border-t border-slate-100">
+                      <div className="relative pl-6 space-y-2 group/meta">
+                        <div className="absolute left-0 top-1 bottom-1 w-1 bg-primary rounded-full group-hover:w-1.5 transition-all"></div>
+                        <h4 className="text-[10px] font-black uppercase tracking-[0.3em] text-slate-400">Key Milestone</h4>
+                        <p className="text-sm font-bold text-slate-900 leading-tight">Organic Farming Awareness <br /> since 2016.</p>
+                      </div>
+                      <div className="relative pl-6 space-y-2 group/meta">
+                        <div className="absolute left-0 top-1 bottom-1 w-1 bg-primary rounded-full group-hover:w-1.5 transition-all"></div>
+                        <h4 className="text-[10px] font-black uppercase tracking-[0.3em] text-slate-400">Reach Scope</h4>
+                        <p className="text-sm font-bold text-slate-900 leading-tight">20+ Village Assemblages <br /> Yearly.</p>
+                      </div>
+                    </div>
+                  </div>
+                </Reveal>
+              </div>
+              <div className="w-full lg:w-1/2 order-1 lg:order-2">
+                <Reveal animation="scale-in" delay={200}>
+                  <div className="relative aspect-video lg:aspect-square rounded-[3rem] overflow-hidden shadow-2xl border-[12px] border-white group-hover:-translate-y-2 transition-transform duration-700">
+                    <Image
+                      src="/rural-development-ai-v2.png"
+                      alt="RDO Agriculture Impact"
+                      fill
+                      className="object-cover"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-primary/20 via-transparent to-transparent"></div>
+                  </div>
+                </Reveal>
+              </div>
+            </div>
+
+            {/* PILLAR: FILMDO (Film Development) */}
+            <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-32 group">
+              <div className="w-full lg:w-1/2">
+                <Reveal animation="scale-in">
+                  <div className="relative aspect-video lg:aspect-square rounded-[3rem] overflow-hidden shadow-2xl border-[12px] border-white group-hover:-translate-y-2 transition-transform duration-700">
+                    <Image
+                      src="/film-development-blue.png"
+                      alt="FILMDO Cinema Impact"
+                      fill
+                      className="object-cover"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-secondary/20 via-transparent to-transparent"></div>
+                  </div>
+                </Reveal>
+              </div>
+              <div className="w-full lg:w-1/2 relative">
+                <Reveal animation="fade-in-left" delay={200}>
+                  <div className="absolute -top-20 -right-10 text-[18rem] font-black text-slate-100 font-display select-none -z-10 group-hover:text-secondary/5 transition-colors">02</div>
+                  <div className="space-y-8">
+                    <div className="inline-block px-4 py-1.5 rounded-lg bg-secondary text-white text-[10px] font-bold uppercase tracking-[0.4em]">Creative Hub</div>
+                    <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight tracking-tight">Film Development <br /> <span className="text-secondary italic font-semibold">Association.</span></h3>
+                    <p className="text-base md:text-lg text-slate-600 font-normal leading-relaxed max-w-xl">
+                      FILMDO is a global catalyst for creative excellence. We provide a platform for <span className="font-bold text-slate-900">100+ filmmakers</span> each year through our international short film awards and production workshops.
+                    </p>
+                    {/* Structural Performance Tags */}
+                    <div className="grid grid-cols-2 gap-8 pt-10 border-t border-slate-100">
+                      <div className="relative pl-6 space-y-2 group/meta">
+                        <div className="absolute left-0 top-1 bottom-1 w-1 bg-secondary rounded-full group-hover:w-1.5 transition-all"></div>
+                        <h4 className="text-[10px] font-black uppercase tracking-[0.3em] text-slate-400">Global Platform</h4>
+                        <p className="text-sm font-bold text-slate-900 leading-tight">Short Film Awards <br /> since 2019.</p>
+                      </div>
+                      <div className="relative pl-6 space-y-2 group/meta">
+                        <div className="absolute left-0 top-1 bottom-1 w-1 bg-secondary rounded-full group-hover:w-1.5 transition-all"></div>
+                        <h4 className="text-[10px] font-black uppercase tracking-[0.3em] text-slate-400">Core Goal</h4>
+                        <p className="text-sm font-bold text-slate-900 leading-tight">Cinematic Empowerment <br /> Workshops.</p>
+                      </div>
+                    </div>
+                  </div>
+                </Reveal>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* SECTION: Core Values */}
-      <section className="py-24 lg:py-32 bg-slate-900 relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2304&auto=format&fit=crop')] bg-cover bg-center opacity-10"></div>
+      {/* SECTION: Strategic Business Units - Executive Mosaic Dark */}
+      {/* SECTION: Strategic Business Units - Editorial Swiss Grid (Light Edition) */}
+      <section className="py-16 lg:py-24 bg-white relative overflow-hidden border-t border-slate-100">
         <div className="max-w-7xl mx-auto px-4 relative z-10">
-          <div className="text-center mb-20">
-            <h2 className="text-primary font-bold tracking-widest text-sm mb-4 uppercase">Our Foundation</h2>
-            <h3 className="text-4xl lg:text-6xl font-bold text-white mb-6">Core Values That <br /> Define RMK</h3>
-            <div className="w-20 h-1 bg-primary mx-auto"></div>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {[
-              {
-                icon: Shield,
-                title: "Unwavering Integrity",
-                desc: "We adhere to the highest ethical standards, ensuring transparency and honesty in every interaction.",
-                color: "from-blue-500 to-indigo-600"
-              },
-              {
-                icon: Target,
-                title: "Strategic Vision",
-                desc: "Anticipating market shifts and creating proactive solutions that lead industries forward.",
-                color: "from-orange-500 to-red-600"
-              },
-              {
-                icon: Heart,
-                title: "Human Centric",
-                desc: "Empowering our workforce and communities, recognizing that people are our greatest asset.",
-                color: "from-emerald-500 to-teal-600"
-              },
-              {
-                icon: Zap,
-                title: "Agile Innovation",
-                desc: "Moving with speed and precision to adapt to new challenges and technological advancements.",
-                color: "from-purple-500 to-pink-600"
-              }
-            ].map((value, i) => (
-              <div key={i} className="group p-8 rounded-[2.5rem] bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/20 transition-all duration-500">
-                <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${value.color} flex items-center justify-center text-white mb-8 shadow-lg group-hover:scale-110 transition-transform`}>
-                  <value.icon className="w-8 h-8" />
+          {/* Section Header styled after About Us */}
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-24 gap-12">
+            <Reveal>
+              <div className="space-y-6">
+                <div className="inline-flex items-center gap-3 px-6 py-2 rounded-full bg-[#fff4f0] border border-primary/10">
+                  <div className="w-5 h-5 rounded-full border-2 border-primary flex items-center justify-center">
+                    <Check className="w-2.5 h-2.5 text-primary stroke-[4]" />
+                  </div>
+                  <span className="text-xs font-bold uppercase tracking-[0.1em] text-primary font-display">Industrial Power</span>
                 </div>
-                <h4 className="text-xl font-bold text-white mb-4">{value.title}</h4>
-                <p className="text-slate-400 leading-relaxed font-light">
-                  {value.desc}
+                <h2 className="text-4xl md:text-5xl lg:text-7xl font-bold text-slate-900 leading-tight tracking-tight">
+                  Our Diverse <span className="text-primary italic font-semibold">Services.</span>
+                </h2>
+                <p className="text-base md:text-lg text-slate-600 font-normal leading-relaxed font-sans max-w-2xl mb-2">
+                  As highlighted in our profile, RMK Group of Company is committed to bridging the gap between potential and opportunity across multiple industries and social initiatives.
                 </p>
               </div>
+            </Reveal>
+
+            {/* Decorative Global Icon */}
+            <div className="hidden lg:block pb-10">
+              <Reveal delay={200}>
+                <div className="relative w-40 h-40">
+                  <div className="absolute inset-0 rounded-full border border-dashed border-slate-200 animate-[spin_10s_linear_infinite]"></div>
+                  <div className="absolute inset-4 rounded-full border border-slate-100 animate-[spin_15s_linear_infinite_reverse]"></div>
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <Globe2 className="w-16 h-16 text-primary/20" />
+                  </div>
+                  <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1.5 w-3 h-3 bg-primary rounded-full animate-pulse"></div>
+                  <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1.5 w-2 h-2 bg-slate-400 rounded-full"></div>
+                  <div className="absolute left-0 top-1/2 -translate-x-1.5 -translate-y-1/2 w-2 h-2 bg-slate-300 rounded-full"></div>
+                </div>
+              </Reveal>
+            </div>
+          </div>
+
+          {/* CREATIVE DESIGN: The Sliding Industrial Accordion */}
+          <div className="flex flex-col lg:flex-row h-auto lg:h-[700px] gap-4 overflow-visible">
+            {[
+              { unit: "Real Estate Services", role: "Property Buying & Consulting", desc: "Assisting clients with trusted solutions, ensuring transparency, legal clarity, and smooth transactions.", img: "/real-estate-tower-ai.png", icon: Building2 },
+              { unit: "Cinema Production", role: "Film & Talent Development", desc: "Supporting cinema and short film production, talent development, and event execution.", img: "/cinema-production-ai.png", icon: Film },
+              { unit: "Legal Consulting", role: "Compliance & Advisory", desc: "Guidance on legal documentation, compliance, and advisory needs for businesses.", img: "/RMK_Legel.png", icon: Scale },
+              { unit: "Document Writing", role: "Verified Processing", desc: "Professional document drafting, verification, and timely execution of legal documents.", img: "/hero-corporate-v3.png", icon: FileText },
+              { unit: "GST Filing", role: "Tax Compliance", desc: "Assisting businesses with GST registration, filing, returns, and statutory requirements.", img: "/Services/Financial Investment & Growth.png", icon: PieChart },
+              { unit: "Social Development", role: "RDO & Community Support", desc: "Rural development, organic farming awareness, and social empowerment initiatives.", img: "/rural-development-ai-v2.png", icon: Users }
+            ].map((item, i) => (
+              <div
+                key={i}
+                className="group relative flex-[1] hover:flex-[4] transition-all duration-700 ease-[cubic-bezier(0.2,1,0.2,1)] min-h-[450px] lg:min-h-full rounded-[3rem] overflow-hidden bg-slate-900 cursor-pointer shadow-lg hover:shadow-2xl opacity-0 animate-[fadeInUp_0.8s_forwards]"
+                style={{ animationDelay: `${i * 100}ms` }}
+              >
+                {/* Visual Foundation */}
+                <Image
+                  src={`${item.img}?q=80&w=2340&auto=format&fit=crop`}
+                  alt={item.unit}
+                  fill
+                  className="object-cover opacity-60 group-hover:opacity-30 group-hover:scale-110 transition-all duration-1000"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
+
+                {/* Vertical Label (Desktop Only) */}
+                <div className="absolute inset-0 flex items-center justify-center pointer-events-none lg:opacity-100 group-hover:opacity-0 transition-opacity duration-300 hidden lg:flex">
+                  <span className="text-xs font-black uppercase tracking-[0.8em] text-white/30 rotate-[-90deg] whitespace-nowrap">
+                    Division {i + 1}
+                  </span>
+                </div>
+
+                {/* Content Overlay */}
+                <div className="absolute inset-0 p-10 lg:p-14 flex flex-col justify-between">
+                  <div className="flex justify-between items-start">
+                    <div className="w-16 h-16 rounded-2xl bg-white/10 backdrop-blur-xl border border-white/20 flex items-center justify-center text-white group-hover:bg-primary group-hover:border-primary transition-all duration-500 shadow-2xl">
+                      <item.icon size={28} />
+                    </div>
+                    <span className="text-[8rem] font-black text-white/5 leading-none select-none opacity-0 group-hover:opacity-100 transition-opacity duration-700 delay-100">0{i + 1}</span>
+                  </div>
+
+                  <div className="space-y-6">
+                    <div className="space-y-2">
+                      <span className="text-[10px] font-bold uppercase tracking-[0.4em] text-primary block opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+                        {item.role}
+                      </span>
+                      <h3 className="text-3xl font-bold text-white tracking-tight transform-none lg:rotate-[-90deg] lg:group-hover:rotate-0 origin-left transition-all duration-700 delay-75 whitespace-nowrap">
+                        {item.unit}
+                      </h3>
+                    </div>
+
+                    <div className="overflow-hidden max-h-0 group-hover:max-h-60 transition-all duration-700 delay-150">
+                      <p className="text-slate-300 text-lg font-light leading-relaxed max-w-[320px]">
+                        {item.desc}
+                      </p>
+                      <div className="pt-8">
+                        <div className="w-12 h-12 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white border border-white/20 group-hover:bg-primary group-hover:border-primary transition-all duration-500 scale-0 group-hover:scale-100 delay-300">
+                          <ArrowUpRight size={20} />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
             ))}
           </div>
+
+
         </div>
       </section>
 
-      {/* SECTION: Awards & Recognition */}
-      <section id="awards" className="py-24 lg:py-40 bg-white relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 relative z-10">
-          <div className="text-center mb-24">
-            <h2 className="text-secondary font-bold tracking-[0.4em] mb-4 text-xs uppercase">Global Recognition</h2>
-            <h3 className="text-4xl lg:text-7xl font-bold text-slate-900 mb-6">Awards & Honors</h3>
-            <div className="w-16 h-1.5 bg-secondary mx-auto"></div>
-          </div>
+      {/* SECTION: Featured Project - Paruthikkottai (Cinematic Focus) */}
+      <section className="py-24 bg-zinc-950 border-t border-zinc-900 relative overflow-hidden">
+        {/* Background Grid Pattern */}
+        <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:40px_40px]"></div>
 
-          <div className="grid md:grid-cols-3 gap-12">
-            {[
-              {
-                year: "2024",
-                title: "Most Diverse Group",
-                org: "Global Business Awards",
-                desc: "Recognized for excellence in managing multi-industry operations with unified strength.",
-                icon: "🏆"
-              },
-              {
-                year: "2023",
-                title: "Excellence in Compliance",
-                org: "International Regulatory Forum",
-                desc: "Awarded for maintaining 100% regulatory standards across all global subsidiaries.",
-                icon: "🏅"
-              },
-              {
-                year: "2022",
-                title: "Visionary Leadership",
-                org: "Industry Leaders Summit",
-                desc: "Presented to RMK Group for pioneering AI-integrated workforce solutions.",
-                icon: "⭐"
-              }
-            ].map((award, i) => (
-              <div key={i} className="group relative p-10 rounded-[3rem] bg-slate-50 border border-slate-100 hover:bg-slate-900 hover:text-white transition-all duration-700">
-                <div className="text-5xl mb-8 group-hover:scale-110 transition-transform duration-500">{award.icon}</div>
-                <p className="text-secondary font-black text-sm tracking-[0.2em] mb-2">{award.year}</p>
-                <h4 className="text-2xl font-bold mb-4 group-hover:text-secondary transition-colors">{award.title}</h4>
-                <p className="text-slate-500 font-light group-hover:text-slate-400 mb-6">{award.org}</p>
-                <p className="text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-700">
-                  {award.desc}
+        <div className="max-w-7xl mx-auto px-6 relative z-10">
+          <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+
+            {/* The Viewfinder (Video) */}
+            <div className="w-full lg:w-2/3 relative group">
+              {/* Camera Interface Overlay Container */}
+              <div className="absolute -inset-4 md:-inset-8 border border-zinc-800 rounded-lg pointer-events-none flex flex-col justify-between p-4 z-20">
+                {/* Top Info Bar */}
+                <div className="flex justify-between items-center text-[10px] font-mono text-white/50 uppercase tracking-widest">
+                  <div className="flex items-center gap-2 text-red-500 font-bold">
+                    <span className="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span> REC
+                  </div>
+                  <div className="hidden md:flex gap-6">
+                    <span>ISO 800</span>
+                    <span>WB 5600K</span>
+                    <span>Shutter 180</span>
+                  </div>
+                  <div className="text-white">BAT 84%</div>
+                </div>
+
+                {/* Center Crosshair */}
+                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-8 h-8 opacity-30">
+                  <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-full bg-white"></div>
+                  <div className="absolute left-0 top-1/2 -translate-y-1/2 h-px w-full bg-white"></div>
+                </div>
+
+                {/* Bottom Info Bar */}
+                <div className="flex justify-between items-center text-[10px] font-mono text-white/50 uppercase tracking-widest">
+                  <span>A001_C024_RAW</span>
+                  <span>24 FPS</span>
+                </div>
+
+                {/* Corner Brackets */}
+                <div className="absolute top-0 left-0 w-4 h-4 border-t border-l border-white/50"></div>
+                <div className="absolute top-0 right-0 w-4 h-4 border-t border-r border-white/50"></div>
+                <div className="absolute bottom-0 left-0 w-4 h-4 border-b border-l border-white/50"></div>
+                <div className="absolute bottom-0 right-0 w-4 h-4 border-b border-r border-white/50"></div>
+              </div>
+
+              {/* The Video Itself */}
+              <div className="aspect-video bg-zinc-900 overflow-hidden relative shadow-2xl shadow-black/50 rounded-sm">
+                <iframe
+                  width="100%"
+                  height="100%"
+                  src="https://www.youtube.com/embed/_Aei0Hh0GBs?si=krUi1Sos13wOm1g7&autoplay=1&mute=1&controls=1&rel=0"
+                  title="Paruthikkottai Teaser"
+                  frameBorder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                  className="absolute inset-0 w-full h-full opacity-80 group-hover:opacity-100 transition-opacity duration-500"
+                ></iframe>
+              </div>
+
+              {/* Lens Flares / Ambient Effects */}
+              <div className="absolute -left-20 -top-20 w-64 h-64 bg-amber-500/10 blur-[80px] rounded-full pointer-events-none mix-blend-screen"></div>
+            </div>
+
+            {/* The Script (Content) */}
+            <div className="w-full lg:w-1/3">
+              <div className="border-l-2 border-primary pl-6 lg:pl-8 py-2">
+                <span className="text-primary font-bold uppercase tracking-[0.3em] text-[10px] mb-3 block">From the Director's Monitor</span>
+                <h2 className="text-4xl md:text-6xl font-display text-white mb-2 font-black tracking-tighter">
+                  PARUTHI<br />KKOTTAI
+                </h2>
+                <span className="inline-block px-2 py-1 bg-zinc-800 text-zinc-400 text-[10px] font-mono uppercase mb-6 rounded">
+                  Scene 42 • Take 3
+                </span>
+
+                <p className="text-zinc-400 text-xs leading-relaxed mb-8 font-mono">
+                  // LOGLINE: "Between the debt and the harvest, a village finds its voice."<br /><br />
+                  An uncompromising look at the agrarian reality. Shot on location in Tirunelveli using natural light and local talent.
                 </p>
-                <div className="absolute top-10 right-10 w-24 h-24 bg-secondary/5 rounded-full blur-2xl group-hover:bg-secondary/20 transition-all"></div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      {/* SECTION: News & Insights */}
-      <section id="news" className="py-24 lg:py-40 bg-slate-50 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 relative z-10">
-          <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
-            <div className="max-w-xl">
-              <h2 className="text-primary font-bold tracking-widest text-sm mb-4 uppercase text-left">RMK Insights</h2>
-              <h3 className="text-4xl lg:text-5xl font-bold text-slate-900 mb-0 leading-tight">Latest from the Group</h3>
-            </div>
-            <a href="#" className="font-bold text-primary hover:text-orange-600 transition-colors flex items-center gap-2 group mb-2">
-              View All News <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-            </a>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {[
-              {
-                date: "Oct 24, 2025",
-                category: "Expansion",
-                title: "RMK Group Launches New Middle East Financial Hub",
-                desc: "Our latest expansion into the UAE market marks a significant milestone in our global financial services strategy.",
-                image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2340&auto=format&fit=crop"
-              },
-              {
-                date: "Sep 15, 2025",
-                category: "Technology",
-                title: "Implementing AI in Workforce Management Solutions",
-                desc: "How we are leveraging artificial intelligence to streamline security operations and manpower efficiency for our clients.",
-                image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2340&auto=format&fit=crop"
-              },
-              {
-                date: "Aug 02, 2025",
-                category: "Awards",
-                title: "Voted Most Trusted Diverse Group of the Year",
-                desc: "Recognizing our commitment to transparency, ethical business practices, and multi-industry excellence.",
-                image: "https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?q=80&w=2340&auto=format&fit=crop"
-              }
-            ].map((post, i) => (
-              <div key={i} className="group bg-white rounded-[2.5rem] overflow-hidden border border-slate-100 shadow-sm hover:shadow-2xl transition-all duration-500">
-                <div className="relative h-64 overflow-hidden bg-slate-200">
-                  <Image src={post.image} alt="" fill className="object-cover group-hover:scale-105 transition-transform duration-700" />
-                  <div className="absolute top-6 left-6 px-4 py-2 bg-white/90 backdrop-blur-md rounded-full text-[10px] font-black uppercase text-primary tracking-widest">
-                    {post.category}
+                <div className="space-y-4 font-mono text-[10px] uppercase tracking-widest">
+                  <div className="flex justify-between border-b border-zinc-900 pb-2">
+                    <span className="text-zinc-500">DIR</span>
+                    <span className="text-white">V. Mari Pandiar</span>
                   </div>
-                </div>
-                <div className="p-8">
-                  <p className="text-slate-400 text-xs font-medium mb-3 uppercase tracking-widest">{post.date}</p>
-                  <h4 className="text-xl font-bold text-slate-900 mb-4 group-hover:text-primary transition-colors leading-tight">
-                    {post.title}
-                  </h4>
-                  <p className="text-slate-500 font-light leading-relaxed text-sm mb-6 line-clamp-2">
-                    {post.desc}
-                  </p>
-                  <button className="text-slate-900 font-bold text-sm flex items-center gap-2 group/btn">
-                    Read Article <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
-                  </button>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* SECTION: Contact & Global Inquiry */}
-      <section id="contact" className="py-24 lg:py-40 bg-white relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-
-          <div className="grid lg:grid-cols-2 gap-20 items-start">
-
-            {/* Left Content: Contact Info */}
-            <div>
-              <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 rounded-full mb-6">
-                <MessageSquare className="w-4 h-4 text-primary" />
-                <span className="text-sm font-bold text-primary uppercase tracking-wider">Contact Us</span>
-              </div>
-
-              <h2 className="text-4xl lg:text-6xl font-bold text-slate-900 mb-8 leading-tight">
-                Let's Build the <br /> <span className="text-primary italic">Next</span> Big Thing.
-              </h2>
-
-              <p className="text-xl text-slate-500 font-light leading-relaxed mb-12 max-w-lg">
-                Whether you have a specific inquiry or just want to explore partnership opportunities, our global team is ready to connect.
-              </p>
-
-              <div className="space-y-8">
-                <div className="flex items-start gap-6 group">
-                  <div className="w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all shadow-sm">
-                    <MapPin className="w-6 h-6" />
+                  <div className="flex justify-between border-b border-zinc-900 pb-2">
+                    <span className="text-zinc-500">PROD</span>
+                    <span className="text-white">RMK Group</span>
                   </div>
-                  <div>
-                    <h4 className="text-lg font-bold text-slate-900 mb-1">Global Headquarters</h4>
-                    <p className="text-slate-500 leading-relaxed">123 Business Park, Financial District, <br />Global City, GC 45001</p>
+                  <div className="flex justify-between border-b border-zinc-900 pb-2">
+                    <span className="text-zinc-500">STATUS</span>
+                    <span className="text-primary font-bold">Post-Production</span>
                   </div>
                 </div>
 
-                <div className="flex items-center gap-6 group">
-                  <div className="w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all shadow-sm">
-                    <Phone className="w-6 h-6" />
-                  </div>
-                  <div>
-                    <h4 className="text-lg font-bold text-slate-900 mb-1">Direct Line</h4>
-                    <p className="text-slate-500 leading-relaxed font-semibold text-lg">+1 (555) 123-4567</p>
-                  </div>
-                </div>
-
-                <div className="flex items-center gap-6 group">
-                  <div className="w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all shadow-sm">
-                    <Mail className="w-6 h-6" />
-                  </div>
-                  <div>
-                    <h4 className="text-lg font-bold text-slate-900 mb-1">Email Inquiry</h4>
-                    <p className="text-slate-500 leading-relaxed font-semibold text-lg hover:text-primary transition-colors">contact@rmkgroup.com</p>
-                  </div>
-                </div>
-              </div>
-
-              {/* Visual Global Presence Card */}
-              <div className="mt-16 p-8 bg-[#0F172A] rounded-[2.5rem] text-white relative overflow-hidden group">
-                <Globe className="absolute -right-10 -bottom-10 w-40 h-40 text-white/5 group-hover:rotate-12 transition-transform duration-1000" />
-                <div className="relative z-10">
-                  <h5 className="text-2xl font-bold mb-2">15+ Countries</h5>
-                  <p className="text-slate-400 text-sm">Strategic presence across Europe, Middle East, and Asia.</p>
-                  <div className="mt-6 flex -space-x-3">
-                    {[1, 2, 3, 4, 5].map(i => (
-                      <div key={i} className="w-10 h-10 rounded-full border-2 border-[#0F172A] bg-slate-700"></div>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Right Column: Contact Form */}
-            <div className="bg-slate-50 p-8 lg:p-12 rounded-[3.5rem] border border-slate-100 shadow-xl shadow-slate-200/50">
-              <form className="space-y-6">
-                <div className="grid md:grid-cols-2 gap-6">
-                  <div className="space-y-2">
-                    <label className="text-sm font-bold text-slate-700 ml-1">Full Name</label>
-                    <input type="text" placeholder="John Doe" className="w-full px-6 py-4 rounded-2xl bg-white border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" />
-                  </div>
-                  <div className="space-y-2">
-                    <label className="text-sm font-bold text-slate-700 ml-1">Email Address</label>
-                    <input type="email" placeholder="john@example.com" className="w-full px-6 py-4 rounded-2xl bg-white border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" />
-                  </div>
-                </div>
-
-                <div className="space-y-2">
-                  <label className="text-sm font-bold text-slate-700 ml-1">Inquiry Type</label>
-                  <select className="w-full px-6 py-4 rounded-2xl bg-white border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all">
-                    <option>Partnership Inquiry</option>
-                    <option>Investment Opportunity</option>
-                    <option>Service Request</option>
-                    <option>General Feedback</option>
-                  </select>
-                </div>
-
-                <div className="space-y-2">
-                  <label className="text-sm font-bold text-slate-700 ml-1">Your Message</label>
-                  <textarea rows={6} placeholder="Tell us about your project or inquiry..." className="w-full px-6 py-4 rounded-2xl bg-white border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all resize-none"></textarea>
-                </div>
-
-                <button className="w-full py-5 bg-primary text-white rounded-2xl font-bold flex items-center justify-center gap-3 hover:bg-orange-600 transition-all shadow-lg hover:shadow-orange-200/50 group">
-                  Send Message
-                  <Send className="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+                <button className="mt-8 w-full py-4 border border-zinc-800 hover:border-primary text-white font-bold uppercase tracking-[0.2em] text-[10px] hover:bg-primary/10 transition-all flex justify-center items-center gap-3 group">
+                  <Play size={14} className="fill-current group-hover:scale-110 transition-transform" /> Trailer coming soon
                 </button>
-              </form>
-              <p className="text-center text-slate-400 text-sm mt-8">
-                We typically respond within 24 hours.
-              </p>
+              </div>
             </div>
 
           </div>
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-20 px-4 bg-gradient-to-br from-slate-50 via-white to-blue-50/30">
-        <div className="max-w-7xl mx-auto">
-          <div className="relative rounded-3xl overflow-hidden">
-            <div className="absolute inset-0 bg-gradient-to-r from-primary via-orange-500 to-orange-600"></div>
-            <div className="relative z-10 py-16 px-8 text-center text-white">
-              <h4 className="text-3xl font-bold mb-4">Ready to Build the Future Together?</h4>
-              <p className="text-lg mb-8 text-white/90 max-w-2xl mx-auto">
-                Partner with RMK Group for innovative solutions that drive growth and create lasting value
+      {/* SECTION: Gallery Showcase */}
+      <section className="py-24 lg:py-40 bg-slate-50 relative overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 relative z-10">
+
+          {/* Section Header */}
+          <Reveal>
+            <div className="text-center mb-16 space-y-6">
+              <div className="inline-flex items-center gap-3 px-6 py-2 rounded-full bg-white border border-slate-200 mx-auto">
+                <div className="w-5 h-5 rounded-full border-2 border-primary flex items-center justify-center">
+                  <Check className="w-2.5 h-2.5 text-primary stroke-[4]" />
+                </div>
+                <span className="text-xs font-bold uppercase tracking-[0.1em] text-primary font-display">Visual Journey</span>
+              </div>
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-950 leading-tight tracking-tight font-display">
+                Moments of <br />
+                <span className="text-primary italic font-semibold">Excellence.</span>
+              </h2>
+              <p className="text-slate-600 text-lg max-w-2xl mx-auto font-normal leading-relaxed">
+                Explore our journey through impactful projects, community initiatives, and industrial achievements.
               </p>
-              <a href="#contact" className="inline-flex items-center gap-2 px-8 py-4 bg-white text-primary font-bold rounded-full hover:bg-slate-100 transition-colors shadow-xl">
-                Schedule a Consultation <span>→</span>
+            </div>
+          </Reveal>
+
+          {/* Masonry Gallery Grid */}
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {/* Image 1 - Samatthuva Pongal */}
+            <Reveal delay={100}>
+              <div className="relative h-[400px] rounded-[2.5rem] overflow-hidden group cursor-pointer">
+                <Image
+                  src="/Samathuva pongal/HG8A7293.JPG"
+                  alt="Samatthuva Pongal Celebration"
+                  fill
+                  className="object-cover group-hover:scale-110 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
+                <div className="absolute bottom-8 left-8 text-white z-10">
+                  <span className="text-xs font-bold uppercase tracking-widest opacity-80 block mb-2">Rural Development Organization</span>
+                  <h4 className="text-xl font-bold font-display">Samatthuva Pongal</h4>
+                </div>
+              </div>
+            </Reveal>
+
+            {/* Image 2 - Pallavaram Pongal */}
+            <Reveal delay={150}>
+              <div className="relative h-[400px] rounded-[2.5rem] overflow-hidden group cursor-pointer">
+                <Image
+                  src="/pallavaram-pongal-cooking.jpg"
+                  alt="Pallavaram Pongal celebration"
+                  fill
+                  className="object-cover group-hover:scale-110 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
+                <div className="absolute bottom-8 left-8 text-white z-10">
+                  <span className="text-xs font-bold uppercase tracking-widest opacity-80 block mb-2">Rural Development Organization</span>
+                  <h4 className="text-xl font-bold font-display">Pallavaram Pongal celebration</h4>
+                </div>
+              </div>
+            </Reveal>
+
+
+            {/* Image 3 - Parutthikottai */}
+            <Reveal delay={200}>
+              <div className="relative h-[400px] rounded-[2.5rem] overflow-hidden group cursor-pointer">
+                <Image
+                  src="/parutthikottai-production.jpg"
+                  alt="Parutthikottai Film Production"
+                  fill
+                  className="object-cover group-hover:scale-110 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
+                <div className="absolute bottom-8 left-8 text-white z-10">
+                  <span className="text-xs font-bold uppercase tracking-widest opacity-80 block mb-2">Film Development Association</span>
+                  <h4 className="text-xl font-bold font-display">Parutthikottai</h4>
+                </div>
+              </div>
+            </Reveal>
+
+
+            {/* Image 4 - Parutthikottai Audio Launch */}
+            <Reveal delay={400}>
+              <div className="relative h-[400px] rounded-[2.5rem] overflow-hidden group cursor-pointer">
+                <Image
+                  src="/parutthikottai-audio-launch.jpg"
+                  alt="Parutthikottai Isai veliyittu Vilzha"
+                  fill
+                  className="object-cover group-hover:scale-110 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
+                <div className="absolute bottom-8 left-8 text-white z-10">
+                  <span className="text-xs font-bold uppercase tracking-widest opacity-80 block mb-2">Film Development Association</span>
+                  <h4 className="text-xl font-bold font-display">Parutthikottai Isai veliyittu Vilzha</h4>
+                </div>
+              </div>
+            </Reveal>
+
+            {/* Image 5 - Senthi Mallar */}
+            <Reveal delay={500}>
+              <div className="relative h-[400px] rounded-[2.5rem] overflow-hidden group cursor-pointer">
+                <Image
+                  src="/senthi-mallar.jpg"
+                  alt="Senthi Mallar Event"
+                  fill
+                  className="object-cover group-hover:scale-110 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
+                <div className="absolute bottom-8 left-8 text-white z-10">
+                  <span className="text-xs font-bold uppercase tracking-widest opacity-80 block mb-2">Rural Development Organization</span>
+                  <h4 className="text-xl font-bold font-display">Senthi Mallar</h4>
+                </div>
+              </div>
+            </Reveal>
+
+            {/* Image 6 - Perur Kovil */}
+            <Reveal delay={600}>
+              <div className="relative h-[400px] rounded-[2.5rem] overflow-hidden group cursor-pointer">
+                <Image
+                  src="/perur-kovil-team.jpg"
+                  alt="Perur Kovil"
+                  fill
+                  className="object-cover group-hover:scale-110 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
+                <div className="absolute bottom-8 left-8 text-white z-10">
+                  <span className="text-xs font-bold uppercase tracking-widest opacity-80 block mb-2">Rural Development Organization</span>
+                  <h4 className="text-xl font-bold font-display">Perur Kovil</h4>
+                </div>
+              </div>
+            </Reveal>
+
+          </div>
+
+          {/* View All CTA */}
+          <Reveal delay={700}>
+            <div className="text-center mt-16 flex justify-center">
+              <AnimatedButton href="/gallery" className="px-8 py-4 rounded-2xl font-display">
+                View Full Gallery <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+              </AnimatedButton>
+            </div>
+          </Reveal>
+
+        </div>
+      </section>
+
+      <section id="alliances" className="py-12 lg:py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <Reveal delay={300}>
+            <div className="p-8 sm:p-12 lg:p-20 bg-slate-950 rounded-[2.5rem] lg:rounded-[3rem] shadow-3xl flex flex-col lg:flex-row items-center justify-between gap-12 relative overflow-hidden">
+              <div className="absolute inset-0 opacity-[0.03] pointer-events-none" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, white 1px, transparent 0)', backgroundSize: '24px 24px' }}></div>
+              <div className="relative z-10 space-y-6 text-center lg:text-left">
+                <h4 className="text-3xl lg:text-5xl font-bold text-white leading-tight">
+                  Ready to architect <br />
+                  your <span className="text-primary italic">Global Presence?</span>
+                </h4>
+                <p className="text-slate-400 max-w-lg font-medium">Explore partnership opportunities across our diverse industrial ecosystem and leverage 25+ years of operational excellence.</p>
+              </div>
+              <a
+                href="/contact#contact-form"
+                className="px-10 py-4.5 rounded-2xl text-lg uppercase tracking-tight group relative overflow-hidden font-semibold transition-all duration-300 flex items-center justify-center gap-2 hover:scale-105 active:scale-95 shadow-lg bg-white text-primary shadow-slate-200/50 hover:bg-slate-50"
+              >
+                Connect Now <ArrowRight size={20} className="group-hover:translate-x-2 transition-transform" />
               </a>
             </div>
-          </div>
+          </Reveal>
         </div>
       </section>
+
+      {/* Contact Section Restoration */}
+
 
       <Footer />
     </main>
