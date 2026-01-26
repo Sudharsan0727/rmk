@@ -1,5 +1,7 @@
 node_modules
 .next
 out
-website_deployment.zip
+*.zip
 staged_files.txt
+.env*
+!public/**/*.zip
