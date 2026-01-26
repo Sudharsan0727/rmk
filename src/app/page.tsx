@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
+import StatCounter from "@/components/StatCounter";
 import Footer from "@/components/Footer";
 import Image from "next/image";
 import Link from "next/link";
@@ -13,6 +14,7 @@ export default function Home() {
     <main className="min-h-screen bg-white relative selection:bg-primary/30 selection:text-white">
       <Navbar />
       <Hero />
+
 
       {/* SECTION: About Us - Global Impact Mural (Project Driven) */}
       <section id="about" className="py-16 lg:py-32 bg-white relative overflow-hidden">
@@ -76,6 +78,7 @@ export default function Home() {
       </section>
 
       <Services />
+      <StatCounter />
 
       {/* SECTION: Why Choose Us - Strategic Split Narrative */}
       <section className="relative bg-white overflow-hidden">
