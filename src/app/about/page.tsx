@@ -28,7 +28,7 @@ export default function AboutPage() {
                 <div className="absolute inset-0 z-0">
                     <div className="absolute inset-0 bg-gradient-to-r from-[#0a1d37] via-[#0a1d37]/90 to-transparent z-10"></div>
                     <Image
-                        src="/Aboutus/Aboutus_banner.png"
+                        src="/about_assets/about_banner.png"
                         alt="RMK Global Excellence"
                         fill
                         className="object-cover opacity-40 blur-[2px]"
@@ -82,7 +82,7 @@ export default function AboutPage() {
                             <Reveal animation="fade-in-left">
                                 <div className="relative aspect-square rounded-[2rem] lg:rounded-[3rem] overflow-hidden shadow-2xl border-[6px] lg:border-[8px] border-white ring-1 ring-slate-100">
                                     <Image
-                                        src="/about-corporate.png"
+                                        src="/Land_promotors.png"
                                         alt="RMK Group Corporate Headquarters"
                                         fill
                                         className="object-cover transition-all duration-1000"
@@ -204,7 +204,7 @@ export default function AboutPage() {
                             <Reveal delay={400}>
                                 <div className="relative h-[300px] lg:h-auto min-h-[400px] rounded-[3rem] overflow-hidden group">
                                     <Image
-                                        src="/Aboutus/Core_Commitment.png"
+                                        src="/about_assets/core_commitment.png"
                                         alt="Strategic Innovation"
                                         fill
                                         className="object-cover group-hover:scale-110 transition-transform duration-1000"

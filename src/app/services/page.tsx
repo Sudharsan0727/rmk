@@ -17,7 +17,7 @@ const mainServices = [
         subtitle: "Property Acquisition & Consulting",
         desc: "We offer trusted real estate solutions, assisting clients with property buying, selling, and consulting, ensuring transparency, legal clarity, and smooth transactions.",
         bullets: ["Buying & Selling", "Property Consulting", "Transparency & Trust", "Smooth Transactions"],
-        image: "/Services/Real Estate & Architecture.png",
+        image: "/services/real_estate_architecture.png",
         icon: Building2,
         color: "text-blue-500",
         bg: "bg-blue-500/5"
@@ -27,7 +27,7 @@ const mainServices = [
         subtitle: "Creative Arts & Event Management",
         desc: "Through our film initiatives and FILMDO association, we support cinema and short film production, talent development, event execution, and platforms that promote emerging creative professionals.",
         bullets: ["Short Film Production", "Talent Development", "Event Strategy", "Creative Platforms"],
-        image: "/Services/Media Production & Branding.png",
+        image: "/services/media_production_branding.png",
         icon: Film,
         color: "text-rose-500",
         bg: "bg-rose-500/5"
@@ -37,7 +37,7 @@ const mainServices = [
         subtitle: "Expert Compliance Advisory",
         desc: "Our legal consulting services provide reliable guidance on legal documentation, compliance, and advisory needs, helping individuals and businesses navigate legal processes with confidence.",
         bullets: ["Documentation Guidance", "Business Compliance", "Legal Advisory", "Confidence in Law"],
-        image: "/Services/Business & Legal Consultancy.png",
+        image: "/services/business_legal_consultancy.png",
         icon: Scale,
         color: "text-indigo-500",
         bg: "bg-indigo-500/5"
@@ -47,7 +47,7 @@ const mainServices = [
         subtitle: "Professional Processing Services",
         desc: "We specialize in professional document drafting, verification, and processing services, ensuring accuracy, compliance, and timely execution across personal and business requirements.",
         bullets: ["Document Drafting", "Verification Services", "Accurate Processing", "Timely Execution"],
-        image: "/Services/Global Trade & Commodities.png",
+        image: "/services/global_trade_commodities.png",
         icon: FileText,
         color: "text-emerald-500",
         bg: "bg-emerald-500/5"
@@ -57,7 +57,7 @@ const mainServices = [
         subtitle: "Efficient Tax Management",
         desc: "We assist businesses with GST registration, filing, returns, and compliance support, helping them meet statutory requirements efficiently and without complexity.",
         bullets: ["GST Registration", "Return & Filing", "Compliance Support", "Complexity Management"],
-        image: "/Services/Financial Investment & Growth.png",
+        image: "/services/financial_investment_growth.png",
         icon: PieChart,
         color: "text-amber-500",
         bg: "bg-amber-500/5"
@@ -67,7 +67,7 @@ const mainServices = [
         subtitle: "Grassroots Social Impact",
         desc: "Through RDO, we actively engage in rural development programs, organic farming awareness, legal aid camps, community events, and social empowerment initiatives aimed at sustainable growth.",
         bullets: ["Rural Programs", "Organic Farming", "Legal Aid Camps", "Community Events"],
-        image: "/Services/Workforce & Global Recruitment.png",
+        image: "/services/workforce_global_recruitment.png",
         icon: Users,
         color: "text-primary",
         bg: "bg-primary/5"
@@ -84,7 +84,7 @@ export default function ServicesPage() {
                 <div className="absolute inset-0 z-0">
                     <div className="absolute inset-0 bg-gradient-to-r from-[#0a1d37] via-[#0a1d37]/90 to-transparent z-10"></div>
                     <Image
-                        src="/Services/Services_banner.png"
+                        src="/services/services_banner.png"
                         alt="RMK Global Services"
                         fill
                         className="object-cover opacity-30"

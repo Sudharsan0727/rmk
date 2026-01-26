@@ -29,7 +29,7 @@ const galleryItems = [
     {
         title: "Parutthikottai Image 1",
         category: "Parutthikottai",
-        image: "/Paruthikottai gallery/1E6A9441.JPG",
+        image: "/Paruthikottai_gallery/1E6A9441.JPG",
         location: "Parutthikottai",
         year: "2024",
         size: "medium"
@@ -37,7 +37,7 @@ const galleryItems = [
     {
         title: "Parutthikottai Image 2",
         category: "Parutthikottai",
-        image: "/Paruthikottai gallery/1E6A9451.JPG",
+        image: "/Paruthikottai_gallery/1E6A9451.JPG",
         location: "Parutthikottai",
         year: "2024",
         size: "medium"
@@ -45,7 +45,7 @@ const galleryItems = [
     {
         title: "Parutthikottai Image 3",
         category: "Parutthikottai",
-        image: "/Paruthikottai gallery/1E6A9566.JPG",
+        image: "/Paruthikottai_gallery/1E6A9566.JPG",
         location: "Parutthikottai",
         year: "2024",
         size: "medium"
@@ -53,7 +53,7 @@ const galleryItems = [
     {
         title: "Parutthikottai Image 4",
         category: "Parutthikottai",
-        image: "/Paruthikottai gallery/1E6A9552.JPG",
+        image: "/Paruthikottai_gallery/1E6A9552.JPG",
         location: "Parutthikottai",
         year: "2024",
         size: "medium"
@@ -61,7 +61,7 @@ const galleryItems = [
     {
         title: "Parutthikottai Image 5",
         category: "Parutthikottai",
-        image: "/Paruthikottai gallery/1E6A9574.JPG",
+        image: "/Paruthikottai_gallery/1E6A9574.JPG",
         location: "Parutthikottai",
         year: "2024",
         size: "medium"
@@ -69,7 +69,7 @@ const galleryItems = [
     {
         title: "Parutthikottai Image 6",
         category: "Parutthikottai",
-        image: "/Paruthikottai gallery/1E6A9622.JPG",
+        image: "/Paruthikottai_gallery/1E6A9622.JPG",
         location: "Parutthikottai",
         year: "2024",
         size: "medium"
@@ -77,7 +77,7 @@ const galleryItems = [
     {
         title: "Parutthikottai Image 7",
         category: "Parutthikottai",
-        image: "/Paruthikottai gallery/1E6A9594.JPG",
+        image: "/Paruthikottai_gallery/1E6A9594.JPG",
         location: "Parutthikottai",
         year: "2024",
         size: "medium"
@@ -86,7 +86,7 @@ const galleryItems = [
     {
         title: "Samatthuva Pongal Image 1",
         category: "Samatthuva Pongal",
-        image: "/Samathuva pongal/HG8A7282.JPG",
+        image: "/Samathuva_pongal/HG8A7282.JPG",
         location: "Samatthuva Pongal",
         year: "2024",
         size: "medium"
@@ -95,7 +95,7 @@ const galleryItems = [
     {
         title: "Samatthuva Pongal Image 3",
         category: "Samatthuva Pongal",
-        image: "/Samathuva pongal/HG8A7293.JPG",
+        image: "/Samathuva_pongal/HG8A7293.JPG",
         location: "Samatthuva Pongal",
         year: "2024",
         size: "medium"
@@ -104,7 +104,7 @@ const galleryItems = [
     {
         title: "Samatthuva Pongal Image 5",
         category: "Samatthuva Pongal",
-        image: "/Samathuva pongal/HG8A7339 - Copy.JPG",
+        image: "/Samathuva_pongal/HG8A7339 - Copy.JPG",
         location: "Samatthuva Pongal",
         year: "2024",
         size: "medium"
@@ -115,7 +115,7 @@ const galleryItems = [
     {
         title: "Samatthuva Pongal Image 9",
         category: "Samatthuva Pongal",
-        image: "/Samathuva pongal/HG8A7398.JPG",
+        image: "/Samathuva_pongal/HG8A7398.JPG",
         location: "Samatthuva Pongal",
         year: "2024",
         size: "medium"
@@ -123,7 +123,7 @@ const galleryItems = [
     {
         title: "Samatthuva Pongal Image 10",
         category: "Samatthuva Pongal",
-        image: "/Samathuva pongal/HG8A7402.JPG",
+        image: "/Samathuva_pongal/HG8A7402.JPG",
         location: "Samatthuva Pongal",
         year: "2024",
         size: "medium"
@@ -131,7 +131,7 @@ const galleryItems = [
     {
         title: "Samatthuva Pongal Image 11",
         category: "Samatthuva Pongal",
-        image: "/Samathuva pongal/HG8A7480.JPG",
+        image: "/Samathuva_pongal/HG8A7480.JPG",
         location: "Samatthuva Pongal",
         year: "2024",
         size: "medium"
@@ -139,7 +139,7 @@ const galleryItems = [
     {
         title: "Samatthuva Pongal Image 12",
         category: "Samatthuva Pongal",
-        image: "/Samathuva pongal/HG8A7495.JPG",
+        image: "/Samathuva_pongal/HG8A7495.JPG",
         location: "Samatthuva Pongal",
         year: "2024",
         size: "medium"
@@ -147,7 +147,7 @@ const galleryItems = [
     {
         title: "Samatthuva Pongal Image 13",
         category: "Samatthuva Pongal",
-        image: "/Samathuva pongal/HG8A7516.JPG",
+        image: "/Samathuva_pongal/HG8A7516.JPG",
         location: "Samatthuva Pongal",
         year: "2024",
         size: "medium"
@@ -156,7 +156,7 @@ const galleryItems = [
     {
         title: "Samatthuva Pongal Image 15",
         category: "Samatthuva Pongal",
-        image: "/Samathuva pongal/HG8A7709.JPG",
+        image: "/Samathuva_pongal/HG8A7709.JPG",
         location: "Samatthuva Pongal",
         year: "2024",
         size: "medium"
@@ -195,23 +195,7 @@ const galleryItems = [
         year: "2024",
         size: "medium"
     },
-    {
-        title: "Perur Kovil Team Honors Ceremony",
-        category: "Coimbatur Perur Patteeswarar Kovil",
-        image: "/perur-kovil-team-garland.jpg",
-        location: "Coimbatore",
-        year: "2024",
-        size: "large"
-    },
 
-    {
-        title: "Pallavaram Pongal Awards Ceremony 2024",
-        category: "Pallavaram Pongal",
-        image: "/pallavaram-pongal-awards.jpg",
-        location: "Pallavaram",
-        year: "2024",
-        size: "large"
-    },
     {
         title: "Pallavaram Pongal Trophy Presentation",
         category: "Pallavaram Pongal",

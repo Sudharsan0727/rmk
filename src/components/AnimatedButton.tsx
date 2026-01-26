@@ -10,6 +10,7 @@ interface AnimatedButtonProps {
     type?: 'button' | 'submit' | 'reset';
     className?: string;
     variant?: 'primary' | 'outline' | 'white';
+    disabled?: boolean;
 }
 
 export default function AnimatedButton({
@@ -18,7 +19,8 @@ export default function AnimatedButton({
     onClick,
     type = 'button',
     className = '',
-    variant = 'primary'
+    variant = 'primary',
+    disabled = false
 }: AnimatedButtonProps) {
     const baseStyles = "group relative overflow-hidden px-6 py-3.5 rounded-full text-sm font-semibold transition-all duration-300 flex items-center justify-center gap-2 hover:scale-105 active:scale-95 shadow-lg w-fit";
 
@@ -28,7 +30,7 @@ export default function AnimatedButton({
         white: "bg-white text-primary shadow-slate-200/50 hover:bg-slate-50"
     };
 
-    const combinedClassName = `${baseStyles} ${variants[variant]} ${className}`;
+    const combinedClassName = `${baseStyles} ${variants[variant]} ${className} ${disabled ? 'opacity-50 cursor-not-allowed grayscale pointer-events-none' : ''}`;
 
     const content = (
         <>
@@ -56,7 +58,7 @@ export default function AnimatedButton({
     }
 
     return (
-        <button type={type} onClick={onClick} className={combinedClassName}>
+        <button type={type} onClick={onClick} className={combinedClassName} disabled={disabled}>
             {content}
         </button>
     );

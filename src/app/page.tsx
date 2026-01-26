@@ -326,7 +326,7 @@ export default function Home() {
               { unit: "Cinema Production", role: "Film & Talent Development", desc: "Supporting cinema and short film production, talent development, and event execution.", img: "/cinema-production-ai.png", icon: Film },
               { unit: "Legal Consulting", role: "Compliance & Advisory", desc: "Guidance on legal documentation, compliance, and advisory needs for businesses.", img: "/RMK_Legel.png", icon: Scale },
               { unit: "Document Writing", role: "Verified Processing", desc: "Professional document drafting, verification, and timely execution of legal documents.", img: "/hero-corporate-v3.png", icon: FileText },
-              { unit: "GST Filing", role: "Tax Compliance", desc: "Assisting businesses with GST registration, filing, returns, and statutory requirements.", img: "/Services/Financial Investment & Growth.png", icon: PieChart },
+              { unit: "GST Filing", role: "Tax Compliance", desc: "Assisting businesses with GST registration, filing, returns, and statutory requirements.", img: "/services/financial_investment_growth.png", icon: PieChart },
               { unit: "Social Development", role: "RDO & Community Support", desc: "Rural development, organic farming awareness, and social empowerment initiatives.", img: "/rural-development-ai-v2.png", icon: Users }
             ].map((item, i) => (
               <div
@@ -522,7 +522,7 @@ export default function Home() {
             <Reveal delay={100}>
               <div className="relative h-[400px] rounded-[2.5rem] overflow-hidden group cursor-pointer">
                 <Image
-                  src="/Samathuva pongal/HG8A7293.JPG"
+                  src="/Samathuva_pongal/HG8A7293.JPG"
                   alt="Samatthuva Pongal Celebration"
                   fill
                   className="object-cover group-hover:scale-110 transition-transform duration-700"
